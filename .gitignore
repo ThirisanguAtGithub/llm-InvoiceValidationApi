@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+
+# SQLite database (runtime data, not source)
+*.db
+*.db-shm
+*.db-wal
+
+# Uploaded PDFs (runtime data)
+uploads/po/*
+uploads/invoices/*
+!uploads/po/.gitkeep
+!uploads/invoices/.gitkeep
+
+# User-specific files
+*.user
+*.suo
+
+# Editor folders
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local-only config overrides (if you create one with secrets/paths)
+appsettings.Local.json
